@@ -1,0 +1,13 @@
+=== Scan Report ===
+Target: scanme.nmap.org
+Time: 2026-04-24 13:44:37.212578
+
+Port 80:
+Service: Unknown
+Risk: Low (HTTP)
+
+Port 22:
+Service: SSH-2.0-OpenSSH_6.6.1p1 Ubuntu-2ubuntu2.13
+Protocol mismatch.
+Risk: Medium (SSH)
+

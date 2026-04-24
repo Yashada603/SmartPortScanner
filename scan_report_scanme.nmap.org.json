@@ -1,0 +1,10 @@
+{
+    "80": {
+        "banner": "Unknown",
+        "risk": "Low (HTTP)"
+    },
+    "22": {
+        "banner": "SSH-2.0-OpenSSH_6.6.1p1 Ubuntu-2ubuntu2.13\r\nProtocol mismatch.",
+        "risk": "Medium (SSH)"
+    }
+}

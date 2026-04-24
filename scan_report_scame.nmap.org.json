@@ -1,0 +1,23 @@
+{
+    "80": {
+        "banner": "HTTP/1.1 403 Forbidden\r\nDate: Fri, 24 Apr 2026 08:17:48 GMT\r\nServer: Apache/2.4.6 (CentOS)\r\nContent-Length: 390\r\nContent-Type: text/html; charset=iso-8859-1\r\n\r\n<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>403 Forbidden</title>\n</head><body>\n<h1>Forbidden</h1>\n<p>You don't have permission to access /\non this server.</p>\n<p>Additionally, a 403 Forbidden\nerror was encountered while trying to use an ErrorDocument to handle the request.</p>\n<hr>\n<address>Apache/2.4.6 (CentOS) Server at test Port 80</address>\n</body></html>",
+        "risk": [
+            "Low",
+            "HTTP - \u0938\u093e\u092e\u093e\u0928\u094d\u092f web traffic"
+        ]
+    },
+    "22": {
+        "banner": "SSH-2.0-OpenSSH_7.4",
+        "risk": [
+            "Medium",
+            "SSH - Brute force possible"
+        ]
+    },
+    "443": {
+        "banner": "Unknown",
+        "risk": [
+            "Low",
+            "HTTPS - Secure"
+        ]
+    }
+}

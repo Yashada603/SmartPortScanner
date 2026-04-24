@@ -1,0 +1,36 @@
+=== PROFESSIONAL SCAN REPORT ===
+Target: scame.nmap.org
+Generated: 2026-04-24 13:47:51.407413
+
+[PORT 80]
+Service: HTTP/1.1 403 Forbidden
+Date: Fri, 24 Apr 2026 08:17:48 GMT
+Server: Apache/2.4.6 (CentOS)
+Content-Length: 390
+Content-Type: text/html; charset=iso-8859-1
+
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<html><head>
+<title>403 Forbidden</title>
+</head><body>
+<h1>Forbidden</h1>
+<p>You don't have permission to access /
+on this server.</p>
+<p>Additionally, a 403 Forbidden
+error was encountered while trying to use an ErrorDocument to handle the request.</p>
+<hr>
+<address>Apache/2.4.6 (CentOS) Server at test Port 80</address>
+</body></html>
+Risk: Low
+Note: HTTP - सामान्य web traffic
+
+[PORT 22]
+Service: SSH-2.0-OpenSSH_7.4
+Risk: Medium
+Note: SSH - Brute force possible
+
+[PORT 443]
+Service: Unknown
+Risk: Low
+Note: HTTPS - Secure
+
